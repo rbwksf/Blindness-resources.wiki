@@ -2,4 +2,4 @@
 
 Why is it adding asterisks?
 
-Link to page:  [Foo Page](foopage.html)
+Link to page:  [Foo Page](foo-page)
